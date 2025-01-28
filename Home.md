@@ -6,11 +6,12 @@
   02/03/2025
 
 # Lab Summary
-The goal of this lab is to understand how to utilize several electronic testing instruments that will be used in future experiments. In this lab, we tested xyz with abc
+The goal of this lab is to understand how to utilize several electronic testing instruments that will be used in future experiments. In this lab, we tested how closely the displayed/expected values of resistors, capacitors, the DC power supply, and the oscilloscope aligned with measurements by a digital multimeter. Values tended to align with the DMM measurement with some slight variance.
 # Methods/Tests: 
 Engineering documentation necessary to repeat the project. Should include:
 Drawings
 Pictures
+
 # Results: Data or outcome from the work. 
 Should include:
 Tables
@@ -39,7 +40,7 @@ $$V_{max} = V * (1+tolerance)$$ and $$V_{min} = V * (1-tolerance)$$
 
 Note: Minimum DMM measurement is 300pF
 
-b. Polarity did **NOT** impact the reading of the electrolytic capacitor becuase it is a passive component.
+b. Polarity did **NOT** impact the reading of the electrolytic capacitor because it is a passive component.
 
 Drawings
 Pictures
