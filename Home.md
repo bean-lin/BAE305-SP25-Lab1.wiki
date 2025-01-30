@@ -34,6 +34,8 @@ Pictures
 
 ## How to use measuring instruments
 
+
+
 # Results: Data or outcome from the work. 
 
 _Objective 1: Use the above-listed lab equipment to measure and verify equipment, component, and circuit values._
