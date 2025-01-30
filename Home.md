@@ -13,7 +13,8 @@ Drawings
 Pictures
 
 ## Instruments and components
-For this laboratory exercise you will need the following:
+
+**For this laboratory exercise you will need the following:**
 
 •	A Digital Multimeter
 
@@ -22,7 +23,6 @@ For this laboratory exercise you will need the following:
 •	An Oscilloscope
 
 •	A computer with access to the internet
-
 
 •	Four different resistors (any value)
 
