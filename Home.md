@@ -16,7 +16,7 @@ Pictures
 
 _Objective 1: Use the above-listed lab equipment to measure and verify equipment, component, and circuit values._
 
-##**1)**
+## **1)**
 
 | Color Code | Expected Resistance |  Maximum Value |  Minimum Value | Measured Resistance | In Range? |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------ |
@@ -29,7 +29,9 @@ Calculated the minimum and maximum values by using the following equations
 
 $$V_{max} = V * (1+tolerance)$$ and $$V_{min} = V * (1-tolerance)$$
 
-**2)**
+## **2)**
+
+### 2a
 
 | Code  | Expected Capacitance |  Maximum Value |  Minimum Value |   Measured Capacitance | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -40,12 +42,14 @@ $$V_{max} = V * (1+tolerance)$$ and $$V_{min} = V * (1-tolerance)$$
 
 Note: Minimum DMM measurement is 300pF
 
-b. Polarity did **NOT** impact the reading of the electrolytic capacitor because it is a passive component.
+### 2b 
+
+Polarity did **NOT** impact the reading of the electrolytic capacitor because it is a passive component.
 
 Drawings
 Pictures
 
-**3)**
+## **3)**
 
 | Voltage | Minimum Current | Measured Voltage |
 | ---- | ---- | ---- |
@@ -58,7 +62,7 @@ Pictures
 
 Note: Auxillary ports use less than 0.1A, so current not measured
 
-**4)**
+## **4)**
 | Measurement Method | Amplitude | Frequency |
 | ---- | ---- | ---- |
 | Counting Squares | $$4_{squares} * 5V/_{square} = 20V$$ | $$F = 1/T = 1/(5_{squares} * 100us/_{square} * 10^{-6} us/s) = $$  |
