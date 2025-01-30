@@ -14,14 +14,16 @@ Pictures
 
 # Results: Data or outcome from the work. 
 
-**1)**
+_Objective 1: Use the above-listed lab equipment to measure and verify equipment, component, and circuit values._
 
-| Color Code  | Expected Resistance (&Omega;) |  Maximum Value (&Omega;) |  Minimum Value (&Omega;) |   Measured Resistance (&Omega;) | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Yellow, Violet, Green, Gold  | 4,700,000  | 4,935,000  | 4,465,000 |4,758,000  |
-| Brown, Green, Black, Gold | 15  | 15.75  | 14.25  | 19.4  |
-| Brown, Gray, Brown, Gold  | 180  | 189  | 171  | 185.2  |
-| Gray, Red, Red, Gold  | 8,200  | 8,610  | 7,790  | 8,250  |
+##**1)**
+
+| Color Code  | Expected Resistance (&Omega;) |  Maximum Value (&Omega;) |  Minimum Value (&Omega;) |   Measured Resistance (&Omega;) | In Range? |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------ |
+| Yellow, Violet, Green, Gold | 4,700,000 | 4,935,000  | 4,465,000 | 4,758,000 | Yes |
+| Brown, Green, Black, Gold | 15 | 15.75 | 14.25 | 19.4 | No | 
+| Brown, Gray, Brown, Gold | 180 | 189  | 171  | 185.2 | Yes |
+| Gray, Red, Red, Gold | 8,200 | 8,610 | 7,790 | 8,250 | Yes |
 
 Calculated the minimum and maximum values by using the following equations 
 
