@@ -34,11 +34,21 @@ The goal of this lab is to understand how to utilize several electronic testing 
 
 ### Digital Multimeter (DMM)
 
-**Resistance)** DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below. Additionally, turn the dial to the &Omega; position, **NOT** the DCV position. Then attach the leads to both sides of the resistor (side does not matter).
+**Resistance:** DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below. Additionally, turn the dial to the &Omega; position, **NOT** the DCV position. Then attach the leads to both sides of the resistor (side does not matter).
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/9754234c12776f3baf79e857eec18ff060a9e0c4/IMG_4678.png)
 
-**Voltage)** To measure Voltage drop across a resistor from a DC power source, use the same setup as above except turn the DMM dial to V with the dash, not the wave. This will ensure that the DMM is reading DC power, not AC power. Then, attach a power source to both sides of the resistor and the DMM voltage leads to both sides as well. Ensure the red lead is on the positive side of the circuit, and black is on the negative or ground side.
+_Image representation of DMM lead positions_
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/cf19d799ecf89a8121a54c27a166b28f16c92c49/IMG_4687.png)
+
+_Correct DMM lead setup to measure resistance_
+
+**Capacitance:** To measure capacitance of a capacitor, the setup is almost identical as resistance. The only difference is the dial should be turned to C instead of &Omega;. Note: The direction of leads does not matter for measuring polarized capacitors like electrolytic capacitors.
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/cf19d799ecf89a8121a54c27a166b28f16c92c49/IMG_4688.png)
+
+_Correct setup for measuring capacitance across a capacitor._
 
 # Results: Data or outcome from the work. 
 
