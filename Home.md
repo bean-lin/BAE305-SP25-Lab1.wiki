@@ -13,14 +13,12 @@ Drawings
 Pictures
 
 # Results: Data or outcome from the work. 
-Should include:
-Tables
 
 **1)**
 
 | Color Code  | Expected Resistance (&Omega;) |  Maximum Value (&Omega;) |  Minimum Value (&Omega;) |   Measured Resistance (&Omega;) | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Yellow, Violet, Green, Gold  | 4,700,000  | 4935000  | 4465000 |4,758,000  |
+| Yellow, Violet, Green, Gold  | 4,700,000  | 4,935,000  | 4,465,000 |4,758,000  |
 | Brown, Green, Black, Gold | 15  | 15.75  | 14.25  | 19.4  |
 | Brown, Gray, Brown, Gold  | 180  | 189  | 171  | 185.2  |
 | Gray, Red, Red, Gold  | 8,200  | 8,610  | 7,790  | 8,250  |
