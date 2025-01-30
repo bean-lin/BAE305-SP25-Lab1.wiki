@@ -34,6 +34,9 @@ Pictures
 
 ## How to use measuring instruments
 
+### Digital Multimeter (DMM)
+
+DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below.
 
 
 # Results: Data or outcome from the work. 
