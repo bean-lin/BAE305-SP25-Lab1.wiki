@@ -36,7 +36,7 @@ Pictures
 
 ### Digital Multimeter (DMM)
 
-DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below.
+DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below. Additionally, turn the dial to the &Omega; position, **NOT** the DCV position
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/9754234c12776f3baf79e857eec18ff060a9e0c4/IMG_4678.png)
 
