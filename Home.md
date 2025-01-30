@@ -32,6 +32,10 @@ The goal of this lab is to understand how to utilize several electronic testing 
 
 ## How to use measuring instruments
 
+### DC Power Supply
+
+**Variable Power:** To use the DC Power supply, there are multiple machine inputs to alter supplied power. Firstly, the variable voltage is the left black and red lead connectors. The voltage difference can be changed using the top dial. Secondly, the current supply limit can also be altered using the lower dial. For the purpose of this lab, we will limit the current supplied to **0.250A or 250mA** for safety and protection of the system.
+
 ### Digital Multimeter (DMM)
 
 **Resistance:** DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below. Additionally, turn the dial to the &Omega; position, **NOT** the DCV position. Then attach the leads to both sides of the resistor (side does not matter).
