@@ -7,10 +7,8 @@
 
 # Lab Summary
 The goal of this lab is to understand how to utilize several electronic testing instruments that will be used in future experiments. In this lab, we tested how closely the displayed/expected values of resistors, capacitors, the DC power supply, and the oscilloscope aligned with measurements by a digital multimeter. Values tended to align with the DMM measurement with some slight variance.
-# Methods/Tests: 
-Engineering documentation necessary to repeat the project. Should include:
-Drawings
-Pictures
+
+# Methods/Tests:
 
 ## Instruments and components
 
@@ -36,11 +34,11 @@ Pictures
 
 ### Digital Multimeter (DMM)
 
-**Resistance)** DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below. Additionally, turn the dial to the &Omega; position, **NOT** the DCV position
+**Resistance)** DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below. Additionally, turn the dial to the &Omega; position, **NOT** the DCV position. Then attach the leads to both sides of the resistor (side does not matter).
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/9754234c12776f3baf79e857eec18ff060a9e0c4/IMG_4678.png)
 
-**Voltage)** To measure 
+**Voltage)** To measure Voltage drop across a resistor from a DC power source, use the same setup as above except turn the DMM dial to V with the dash, not the wave. This will ensure that the DMM is reading DC power, not AC power. Then, attach a power source to both sides of the resistor and the DMM voltage leads to both sides as well. Ensure the red lead is on the positive side of the circuit, and black is on the negative or ground side.
 
 # Results: Data or outcome from the work. 
 
