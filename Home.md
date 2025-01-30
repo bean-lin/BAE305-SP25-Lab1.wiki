@@ -73,7 +73,7 @@ _Objective 1: Use the above-listed lab equipment to measure and verify equipment
 
 Calculated the minimum and maximum values by using the following equations 
 
-$$&Omega;_{max} = &Omega; * (1+tolerance)$$ and $$&Omega;_{min} = &Omega; * (1-tolerance)$$
+$$\Omega_{max} = \Omega * (1+tolerance)$$ and $$\Omega_{min} = \Omega * (1-tolerance)$$
 
 ## **2)**
 
