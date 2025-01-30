@@ -32,6 +32,7 @@ Pictures
 
 •	A 10KΩ resistor
 
+## How to use measuring instruments
 
 # Results: Data or outcome from the work. 
 
