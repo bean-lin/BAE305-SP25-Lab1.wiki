@@ -12,16 +12,24 @@ Engineering documentation necessary to repeat the project. Should include:
 Drawings
 Pictures
 
-Instruments and components
+## Instruments and components
 For this laboratory exercise you will need the following:
 
 •	A Digital Multimeter
+
 •	A Function Generator
+
 •	An Oscilloscope
+
 •	A computer with access to the internet
+
+
 •	Four different resistors (any value)
+
 •	Four different capacitors (any value, at least one electrolytic)
+
 •	A DC Power supply
+
 •	A 10KΩ resistor
 
 
