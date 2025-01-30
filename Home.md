@@ -18,7 +18,7 @@ _Objective 1: Use the above-listed lab equipment to measure and verify equipment
 
 ##**1)**
 
-| Color Code  | Expected Resistance |  Maximum Value (&Omega;) |  Minimum Value (&Omega;) |   Measured Resistance (&Omega;) | In Range? |
+| Color Code | Expected Resistance |  Maximum Value |  Minimum Value | Measured Resistance | In Range? |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------ |
 | Yellow, Violet, Green, Gold | 4.700M&Omega; | 4.935M&Omega;  | 4.465M&Omega; | 4.758M&Omega; | Yes |
 | Brown, Green, Black, Gold | 15&Omega; | 15.75&Omega; | 14.25&Omega; | 19.4&Omega; | No | 
