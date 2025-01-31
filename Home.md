@@ -42,7 +42,7 @@ _Image 1: Frontal controls and correct lead connections for variable power._
 
 ### Digital Multimeter (DMM)
 
-**Resistance:** DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below. Additionally, turn the dial to the &Omega; position, **NOT** the DCV position. Then attach the leads to both sides of the resistor (side does not matter).
+**Resistance:** DMMs have multiple different uses. The first use for this lab will be to measure resistance of a resistor. To setup a DMM to measure resistance, the red and black cables should be attached to their matching ports on the DMM as shown below. Additionally, turn the dial to the &Omega; position, **NOT** the DCV position. Then attach the leads to both sides of the resistor (orientation does not matter).
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/9754234c12776f3baf79e857eec18ff060a9e0c4/IMG_4678.png)
 
@@ -80,7 +80,7 @@ $$\Omega_{max} = \Omega * (1+tolerance)$$ and $$\Omega_{min} = \Omega * (1-toler
 ### 2a
 _Table 2. Expected and Measured Capacitance_ 
 | Code  | Expected Capacitance |  Maximum Value |  Minimum Value |   Measured Capacitance | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | :-------------: | :-------------: | :-------------: | :-------------: |
 | 22j | 22.0pF | 23.1pF | 20.9pF | 0.30nF |
 | 105Z | 1.00uF | - | - | 1.19uF |
 | 102 | 1.00nF | - | - | 1.30nF |
@@ -90,15 +90,12 @@ Note: Minimum DMM measurement is 300pF
 
 ### 2b 
 
-Polarity did **NOT** impact the reading of the electrolytic capacitor because it is a passive component.
-
-Drawings
-Pictures
+In our case, polarity did **NOT** impact the reading of the electrolytic capacitor because the DMM applies only a small voltage to measure capacitance. If the electrolytic capacitor were to (incorrectly) be inserted with reversed polarity into a circuit with a higher voltage potential instead, the capacitor would be liable to explode, damaging itself, other parts of the circuit, and any nearby people. 
 
 ## **3)**
 _Table 3. Measured DCPS Voltage_ 
 | Voltage | Minimum Current | Measured Voltage |
-| ---- | ---- | ---- |
+| ---- | :----: | :----: |
 | 1.5V | 250mA | 1.484V - 1.521V |
 | 7V | 250mA | 6.99V - 7.01V |
 | 12V | 250mA | 11.98V - 12.01V |
@@ -112,31 +109,29 @@ Voltage measurements from the DMM fluctuated rapidly without settling when measu
 
 ## **4)**
 _Table 4. Comparison of Methods for Measuring Amplitude and Frequency_ 
-| Measurement Method | Peak-to-Peak Amplitude (V) | Amplitude (V) | Frequency |
-| ---- | ---- | ---- | ---- |
-| Counting Squares | $$4_{squares} * 5V/_{square} = 20V$$ |  |$$F = 1/T = 1/(5_{squares} * 100us/_{square} * 10^{-6} us/s) = $$  |
-| Cursor | &Delta;V = 20.4 | 10.2 | &Delta;t 484us |
-| Measurement | 20.40V | 10.2 |2.092khz |
-| Fluke DMM | -- | 7.16V | 2.092khz |
-| Fluke DMM Adjusted | -- | 10.12V | 2.092khz |
+| Measurement Method | Peak-to-Peak Amplitude (V) | Amplitude (V) | Frequency (kHz) |
+| ---- | :----: | :----: | :----: |
+| Counting Squares | $$4_{squares} * 5V/_{square} = 20V$$ | 10 | 2.00 $$F = 1/T = 1/(5_{squares} * 100us/_{square} * 10^{-6} us/s) = $$  |
+| Cursor | 20.4 | 10.2 | 2.07 (&Delta;t = 484&mu;s) |
+| Measurement | 20.40 | 10.20 | 2.094 |
+| Fluke DMM | -- | 7.16 | 2.09 |
+| Fluke DMM Adjusted | -- | 10.1 | 2.09 |
 
 Multimeter uses RMS, O-Scope measures peak to peak &Delta;T
 
 $$f = 1/T$$
 
 # Discussion: 
-What you can learn from the results obtained. Should include:
-Answers to proposed questions.
 
 **Discussion Question 1: Do the instruments (power supply, DMM) agree with each other? Why?**
 
 As seen in Table 3, the power supply and DMM agree with each other. The trial with the largest difference, AUX 5V, had only a 4.28% difference in measurements. Since the difference between instruments was consistently less 5% over multiple trials, it can safely be concluded that they are in agreement. 
 
-Discussion Question 2: Do the instruments (osciloscope, DMM) agree? Why?
+**Discussion Question 2: Do the instruments (oscilloscope, DMM) agree? Why?**
 
-The 
+Similarly, the oscilloscope and the DMM agree with one another. Some conversion is required since the DMM measures in RMS voltage and the oscilloscope measures peak-to-trough or peak-to-peak amplitude, however once in a common base the two instruments align. 
 
-The DMM introduces inaccuracy to measurements because the instrument has a resistance that it adds to the circuit. Though this resistance is controlled to mitigate the DMM's impact to a circuit (minimized when measuring in series and maximized when measuring in parallel), it cannot reach values of 0&Omega;s or infinite &Omega;s that would be required to make the device truly "invisible" to the circuit. 
+The DMM introduces inaccuracy to measurements because the instrument has a resistance that it adds to the circuit. Though this resistance is controlled to mitigate the DMM's impact to a circuit (minimized when measuring in series and maximized when measuring in parallel), it cannot reach values of 0&Omega;s or infinite &Omega;s that would be required to make the device truly "invisible" to the circuit. In general, this means that the DMM will record values that are slightly less than their true value.
 
 # Conclusion: 
 Most important things derived/learned from the lab and report (one or two paragraphs).
