@@ -6,7 +6,7 @@
   02/03/2025
 
 # Lab Summary
-The goal of this lab is to understand how to utilize several electronic testing instruments that will be used in future experiments. In this lab, we tested how closely the displayed/expected values of resistors, capacitors, the DC power supply, and the oscilloscope aligned with measurements by a digital multimeter. Values tended to align with the DMM measurement with some slight variance.
+The goal of this lab is to understand how to utilize several electronic testing instruments that will be used in future experiments. In this lab, we tested how closely the displayed/expected values of resistors, capacitors, the DC power supply, and the oscilloscope aligned with measurements by a digital multimeter. Values tended to align with the DMM measurement with some slight variance. 
 
 # Methods/Tests:
 
@@ -63,7 +63,7 @@ _Image 4: Correct setup for measuring capacitance across a capacitor._
 _Objective 1: Use the above-listed lab equipment to measure and verify equipment, component, and circuit values._
 
 ## **1)**
-
+_Table 1. Expected and Measured Resistance_ 
 | Color Code | Expected Resistance |  Maximum Value |  Minimum Value | Measured Resistance | In Range? |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------ |
 | Yellow, Violet, Green, Gold | 4.700M&Omega; | 4.935M&Omega;  | 4.465M&Omega; | 4.758M&Omega; | Yes |
@@ -78,10 +78,10 @@ $$\Omega_{max} = \Omega * (1+tolerance)$$ and $$\Omega_{min} = \Omega * (1-toler
 ## **2)**
 
 ### 2a
-
+_Table 2. Expected and Measured Capacitance_ 
 | Code  | Expected Capacitance |  Maximum Value |  Minimum Value |   Measured Capacitance | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 22j | 22.0pF | 23.1pF | 20.9pF | 0.30nf |
+| 22j | 22.0pF | 23.1pF | 20.9pF | 0.30nF |
 | 105Z | 1.00uF | - | - | 1.19uF |
 | 102 | 1.00nF | - | - | 1.30nF |
 | 470uF | 470uF | - | - | 522uF |
@@ -96,7 +96,7 @@ Drawings
 Pictures
 
 ## **3)**
-
+_Table 3. Measured DCPS Voltage_ 
 | Voltage | Minimum Current | Measured Voltage |
 | ---- | ---- | ---- |
 | 1.5V | 250mA | 1.484V - 1.521V |
@@ -106,15 +106,19 @@ Pictures
 | AUX 5.0VDC | N/A | 5.214V |
 | AUX 12VDC | N/A | 12.06V |
 
-Note: Auxillary ports use less than 0.1A, so current not measured
+Note: Auxiliary ports use less than 0.1A, so current was not measured.
+
+Voltage measurements from the DMM fluctuated rapidly without settling when measuring output from the non-auxiliary channel and have been notated as a range of values in Table 3 accordingly.
 
 ## **4)**
-| Measurement Method | Amplitude | Frequency |
-| ---- | ---- | ---- |
-| Counting Squares | $$4_{squares} * 5V/_{square} = 20V$$ | $$F = 1/T = 1/(5_{squares} * 100us/_{square} * 10^{-6} us/s) = $$  |
-| Cursor | &Delta;V = 20.4 | &Delta;t 484us |
-| Measurement | 20.40V | 2.092khz |
-| Fluke DMM | 7.16V | 2.092khz |
+_Table 4. Comparison of Methods for Measuring Amplitude and Frequency_ 
+| Measurement Method | Peak-to-Peak Amplitude (V) | Amplitude (V) | Frequency |
+| ---- | ---- | ---- | ---- |
+| Counting Squares | $$4_{squares} * 5V/_{square} = 20V$$ |  |$$F = 1/T = 1/(5_{squares} * 100us/_{square} * 10^{-6} us/s) = $$  |
+| Cursor | &Delta;V = 20.4 | 10.2 | &Delta;t 484us |
+| Measurement | 20.40V | 10.2 |2.092khz |
+| Fluke DMM | -- | 7.16V | 2.092khz |
+| Fluke DMM Adjusted | -- | 10.12V | 2.092khz |
 
 Multimeter uses RMS, O-Scope measures peak to peak &Delta;T
 
@@ -124,9 +128,15 @@ $$f = 1/T$$
 What you can learn from the results obtained. Should include:
 Answers to proposed questions.
 
-Discussion Question 1: Do the instruments (power supply, DMM) agree with each other? Why?
+**Discussion Question 1: Do the instruments (power supply, DMM) agree with each other? Why?**
+
+As seen in Table 3, the power supply and DMM agree with each other. The trial with the largest difference, AUX 5V, had only a 4.28% difference in measurements. Since the difference between instruments was consistently less 5% over multiple trials, it can safely be concluded that they are in agreement. 
 
 Discussion Question 2: Do the instruments (osciloscope, DMM) agree? Why?
+
+The 
+
+The DMM introduces inaccuracy to measurements because the instrument has a resistance that it adds to the circuit. Though this resistance is controlled to mitigate the DMM's impact to a circuit (minimized when measuring in series and maximized when measuring in parallel), it cannot reach values of 0&Omega;s or infinite &Omega;s that would be required to make the device truly "invisible" to the circuit. 
 
 # Conclusion: 
 Most important things derived/learned from the lab and report (one or two paragraphs).
