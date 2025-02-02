@@ -73,7 +73,7 @@ _Table 1. Expected and Measured Resistance_
 
 Calculated the minimum and maximum values by using the following equations 
 
-$$\Omega_{max} = \Omega * (1+tolerance)$$ and $$\Omega_{min} = \Omega * (1-tolerance)$$
+$$\Omega_{max} = \Omega \cdot (1+tolerance)$$ and $$\Omega_{min} = \Omega \cdot (1-tolerance)$$
 
 ## **2)**
 
@@ -111,13 +111,17 @@ Voltage measurements from the DMM fluctuated rapidly without settling when measu
 _Table 4. Comparison of Methods for Measuring Amplitude and Frequency_ 
 | Measurement Method | Peak-to-Peak Amplitude (V) | Amplitude (V) | Frequency (kHz) |
 | ---- | :----: | :----: | :----: |
-| Counting Squares | $$4_{squares} * 5V/_{square} = 20V$$ | 10 | 2.00 $$F = 1/T = 1/(5_{squares} * 100us/_{square} * 10^{-6} us/s) = $$  |
+| Counting Squares | $$4_{squares} \cdot 5V/_{square} = 20V$$ | 10 | 2.00 $$F = 1/T = 1/(5_{squares} \cdot 100us/_{square} * 10^{-6} us/s) = $$  |
 | Cursor | 20.4 | 10.2 | 2.07 (&Delta;t = 484&mu;s) |
 | Measurement | 20.40 | 10.20 | 2.094 |
-| Fluke DMM | $$7.16 \cdot 2 \sqrt{2}$$ | 7.16 | 2.09 |
-| Fluke DMM Adjusted | -- | 10.1 | 2.09 |
+| Fluke DMM | -- | 7.16 | 2.09 |
+| Fluke DMM Adjusted | $$7.16V \cdot 2 \sqrt{2} = 20.25V$$ | 10.1 | 2.09 |
 
 Multimeter uses RMS, O-Scope measures peak to peak &Delta;T
+
+To convert RMS to Peak-To-Peak
+
+$$\DeltaV = V_{RMS} \cdot 2 \cdot \sqrt{2}$$
 
 $$f = 1/T$$
 
