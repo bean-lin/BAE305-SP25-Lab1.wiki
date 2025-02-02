@@ -114,7 +114,7 @@ _Table 4. Comparison of Methods for Measuring Amplitude and Frequency_
 | Counting Squares | $$4_{squares} * 5V/_{square} = 20V$$ | 10 | 2.00 $$F = 1/T = 1/(5_{squares} * 100us/_{square} * 10^{-6} us/s) = $$  |
 | Cursor | 20.4 | 10.2 | 2.07 (&Delta;t = 484&mu;s) |
 | Measurement | 20.40 | 10.20 | 2.094 |
-| Fluke DMM | -- | 7.16 | 2.09 |
+| Fluke DMM | $$7.16 \cdot 2 \sqrt{2}$$ | 7.16 | 2.09 |
 | Fluke DMM Adjusted | -- | 10.1 | 2.09 |
 
 Multimeter uses RMS, O-Scope measures peak to peak &Delta;T
