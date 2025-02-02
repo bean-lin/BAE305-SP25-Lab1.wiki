@@ -121,7 +121,7 @@ Multimeter uses RMS, O-Scope measures peak to peak &Delta;T
 
 To convert RMS to Peak-To-Peak
 
-$$\DeltaV = V_{RMS} \cdot 2 \cdot \sqrt{2}$$
+$$\Delta V = V_{RMS} \cdot 2 \cdot \sqrt{2}$$
 
 $$f = 1/T$$
 
