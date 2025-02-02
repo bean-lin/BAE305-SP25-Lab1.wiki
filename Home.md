@@ -111,7 +111,7 @@ Voltage measurements from the DMM fluctuated rapidly without settling when measu
 _Table 4. Comparison of Methods for Measuring Amplitude and Frequency_ 
 | Measurement Method | Peak-to-Peak Amplitude (V) | Amplitude (V) | Frequency (kHz) |
 | ---- | :----: | :----: | :----: |
-| Counting Squares | $$4_{squares} \cdot 5V/_{square} = 20V$$ | 10 | 2.00 $$F = 1/T = 1/(5_{squares} \cdot 100us/_{square} * 10^{-6} us/s) = $$  |
+| Counting Squares | $$4_{squares} \cdot 5V/_{square} = 20V$$ | 10 | $$F = \frac{1}{T} = \frac{1}{5_{squares}} \cdot 100\frac{us}{_{square}} * 10^{-6} \frac{\mu s}{s}) = 2.00khz$$  |
 | Cursor | 20.4 | 10.2 | 2.07 (&Delta;t = 484&mu;s) |
 | Measurement | 20.40 | 10.20 | 2.094 |
 | Fluke DMM | -- | 7.16 | 2.09 |
