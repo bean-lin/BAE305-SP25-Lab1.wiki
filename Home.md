@@ -117,9 +117,7 @@ _Table 4. Comparison of Methods for Measuring Amplitude and Frequency_
 | Fluke DMM | -- | 7.16 | 2.09 |
 | Fluke DMM Adjusted | $$7.16V \cdot 2 \sqrt{2} = 20.25V$$ | 10.1 | 2.09 |
 
-Multimeter uses RMS, O-Scope measures peak to peak &Delta;T
-
-To convert RMS to Peak-To-Peak
+Multimeter uses RMS, O-Scope measures peak to peak &Delta;V. To convert RMS to Peak-To-Peak
 
 $$\Delta V = V_{RMS} \cdot 2 \cdot \sqrt{2}$$
 
