@@ -66,6 +66,18 @@ _Image 5: Correct setup for measuring capacitance across a capacitor._
 
 _Image 6: DMM measuring capacitance circuit diagram_
 
+### Oscilloscope (OScope)
+
+To measure voltage differential across a component, the OScope will be wired in parallel to the desired component while it is powered. The correct wiring is as follows. 
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/c39d9d9092a16b03a772e64c0544b85deb8d936d/IMG_4686.png)
+
+_Image 7: OScope measuring voltage_
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/c39d9d9092a16b03a772e64c0544b85deb8d936d/OScope%20Voltage.png)
+
+_Image 8: Oscope measuring voltage circuit diagram_
+
 # Results: Data or outcome from the work. 
 
 _Objective 1: Use the above-listed lab equipment to measure and verify equipment, component, and circuit values._
