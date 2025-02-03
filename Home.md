@@ -1,4 +1,4 @@
-# Lab report 1: Knowing Your Instruments
+# Lab Report 1: Knowing Your Instruments
 
 * Benjamin Lin
 * Avis Chen
