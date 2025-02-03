@@ -3,7 +3,7 @@
 * Benjamin Lin
 * Avis Chen
 
-** 02/03/2025 **
+**02/03/2025**
 
 # Lab Summary
 The goal of this lab is to understand how to utilize several electronic testing instruments that will be used in future experiments. In this lab, we tested how closely the displayed/expected values of resistors, capacitors, the DC power supply, and the oscilloscope aligned with measurements by a digital multimeter. Values tended to align with the DMM measurement with some slight variance. 
@@ -31,6 +31,8 @@ The goal of this lab is to understand how to utilize several electronic testing 
 •	A 10KΩ resistor
 
 ## How to use measuring instruments
+
+_Note: The measurement directions are in depth for future referrals in later lab reports._
 
 ### DC Power Supply
 
