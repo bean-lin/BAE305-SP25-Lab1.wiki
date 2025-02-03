@@ -3,7 +3,7 @@
 * Benjamin Lin
 * Avis Chen
 
-** 02/03/2025
+** 02/03/2025 **
 
 # Lab Summary
 The goal of this lab is to understand how to utilize several electronic testing instruments that will be used in future experiments. In this lab, we tested how closely the displayed/expected values of resistors, capacitors, the DC power supply, and the oscilloscope aligned with measurements by a digital multimeter. Values tended to align with the DMM measurement with some slight variance. 
@@ -52,11 +52,19 @@ _Image 2: Representation of DMM lead positions._
 
 _Image 3: Correct DMM lead setup to measure resistance._
 
+![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/c39d9d9092a16b03a772e64c0544b85deb8d936d/Measuring%20Resistance.png)
+
+_Image 4: DMM measuring resistance circuit diagram_
+
 **Capacitance:** To measure capacitance of a capacitor, the setup is almost identical as resistance. The only difference is the dial should be turned to C instead of &Omega;. Note: The direction of leads does not matter for measuring polarized capacitors like electrolytic capacitors.
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/cf19d799ecf89a8121a54c27a166b28f16c92c49/IMG_4688.png)
 
-_Image 4: Correct setup for measuring capacitance across a capacitor._
+_Image 5: Correct setup for measuring capacitance across a capacitor._
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/c39d9d9092a16b03a772e64c0544b85deb8d936d/Measuring%20Capacitance.png)
+
+_Image 6: DMM measuring capacitance circuit diagram_
 
 # Results: Data or outcome from the work. 
 
