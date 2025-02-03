@@ -36,7 +36,7 @@ _Note: The measurement directions are in depth for future referrals in later lab
 
 ### DC Power Supply
 
-**Variable Power:** To use the DC Power supply, there are multiple machine inputs to alter supplied power. Firstly, the variable voltage is the left black and red lead connectors. The voltage difference can be changed using the top dial. Secondly, the current supply limit can also be altered using the lower dial. For the purpose of this lab, we will limit the current supplied to **0.250A or 250mA** for safety and protection of the system.
+**Variable Power:** To use the DC Power supply, there are multiple machine inputs to alter supplied power. Firstly, the variable voltage is the left black and red lead connectors. The voltage difference can be changed using the top dial. Secondly, the current supply limit can also be altered using the lower dial. Additionally, a switch on the back will toggle the voltage of Auxiliary 1 channel 1 between 3.3V and 5V. For the purpose of this lab, we will limit the current supplied to **0.250A or 250mA** for safety and protection of the system.
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/cf19d799ecf89a8121a54c27a166b28f16c92c49/IMG_4681.png)
 
@@ -58,7 +58,7 @@ _Image 3: Correct DMM lead setup to measure resistance._
 
 _Image 4: DMM measuring resistance circuit diagram_
 
-**Capacitance:** To measure capacitance of a capacitor, the setup is almost identical as resistance. The only difference is the dial should be turned to C instead of &Omega;. Note: The direction of leads does not matter for measuring polarized capacitors like electrolytic capacitors.
+**Capacitance:** To measure capacitance of a capacitor, the setup is almost identical to measuring resistance. The only difference is the dial should be turned to C instead of &Omega;. Note: The direction of leads does not matter for measuring polarized capacitors like electrolytic capacitors.
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/cf19d799ecf89a8121a54c27a166b28f16c92c49/IMG_4688.png)
 
@@ -74,11 +74,11 @@ To measure voltage differential across a component, the OScope will be wired in 
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/c39d9d9092a16b03a772e64c0544b85deb8d936d/IMG_4686.png)
 
-_Image 7: OScope measuring voltage_
+_Image 7: Oscilloscope measuring voltage_
 
 ![](https://github.com/bean-lin/BAE305-SP25-Lab1/blob/c39d9d9092a16b03a772e64c0544b85deb8d936d/OScope%20Voltage.png)
 
-_Image 8: Oscope measuring voltage circuit diagram_
+_Image 8: Oscilloscope measuring voltage circuit diagram_
 
 # Results: Data or outcome from the work. 
 
@@ -137,11 +137,13 @@ _Table 4. Comparison of Methods for Measuring Amplitude and Frequency_
 | Cursor | 20.4 | 10.2 | 2.07 (&Delta;t = 484&mu;s) |
 | Measurement | 20.40 | 10.20 | 2.094 |
 | Fluke DMM | -- | 7.16 | 2.09 |
-| Fluke DMM Adjusted | $$7.16V \cdot 2 \sqrt{2} = 20.25V$$ | $$V = \frac{20.25V}{2} = 10.1V$$ | 2.09 |
+| Fluke DMM Adjusted | $$7.16V \cdot 2 \sqrt{2} = 20.3V$$ | $$V = \frac{20.25V}{2} = 10.1V$$ | 2.09 |
 
-Multimeter uses RMS, O-Scope measures peak to peak &Delta;V. To convert RMS to Peak-To-Peak
+While at first it may seem that the DMM measured a significantly different voltage than the oscilloscope, the two values are actually very similar. The apparent difference happens because the two instruments use a different basis for measuring voltage. The multimeter uses root mean square (RMS) voltage, while the oscilloscope measures peak-to-peak or peak-to-trough &Delta;V. To convert RMS to peak-to-peak voltage, the following equation was used.
 
 $$\Delta V = V_{RMS} \cdot 2 \cdot \sqrt{2}$$
+
+Similarly, the two instruments reported frequency in two different ways. When counting squares and using the cursor the oscilloscope provided a time period in &mu;s whereas the the multimeter reported a frequency kHz. To put the measurements in a common basis, the following equation was used to convert period to frequency. 
 
 $$f = 1/T$$
 
@@ -159,4 +161,4 @@ The DMM introduces inaccuracy to measurements because the instrument has a resis
 
 # Conclusion: 
 
-This lab demonstrates several key tasks in utilizing electronic testing instruments, checking component values and tolerances, and understanding capabilities and limitations of the instruments and components. Our testing found that the resistors were generally in tolerance of their rated values. We also found that the instruments generally agreed with each other. There were slight variances depending on the measurement techniques that could be attributed to reading error or small discrepancies in overall circuit resistance due to the instruments. Overall, this lab provided useful hands-on experience to enable the group to complete future labs in more complex circuits.
+This lab demonstrates several key tasks in utilizing electronic testing instruments, checking component values and tolerances, and understanding capabilities and limitations of the instruments and components. Our testing found that the resistors were generally in tolerance of their rated values. We also found that the instruments (DCPS, oscilloscope, and DMM) generally agreed with each other. There were slight variances depending on the measurement techniques that could be attributed to reading error or small discrepancies in overall circuit resistance due to the instruments. Overall, this lab provided useful hands-on experience to enable the group to complete future labs in more complex circuits.
