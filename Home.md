@@ -136,5 +136,5 @@ Similarly, the oscilloscope and the DMM agree with one another. Some conversion 
 The DMM introduces inaccuracy to measurements because the instrument has a resistance that it adds to the circuit. Though this resistance is controlled to mitigate the DMM's impact to a circuit (minimized when measuring in series and maximized when measuring in parallel), it cannot reach values of 0&Omega;s or infinite &Omega;s that would be required to make the device truly "invisible" to the circuit. In general, this means that the DMM will record values that are slightly less than their true value.
 
 # Conclusion: 
-Most important things derived/learned from the lab and report (one or two paragraphs).
 
+This lab demonstrates several key tasks in utilizing electronic testing instruments, checking component values and tolerances, and understanding capabilities and limitations of the instruments and components. Our testing found that the resistors were generally in tolerance of their rated values. We also found that the instruments generally agreed with each other. There were slight variances depending on the measurement techniques that could be attributed to reading error or small discrepancies in overall circuit resistance due to the instruments. Overall, this lab provided useful hands-on experience to enable the group to complete future labs in more complex circuits.
