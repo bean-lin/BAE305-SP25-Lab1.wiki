@@ -3,7 +3,7 @@
 * Benjamin Lin
 * Avis Chen
 
-  02/03/2025
+** 02/03/2025
 
 # Lab Summary
 The goal of this lab is to understand how to utilize several electronic testing instruments that will be used in future experiments. In this lab, we tested how closely the displayed/expected values of resistors, capacitors, the DC power supply, and the oscilloscope aligned with measurements by a digital multimeter. Values tended to align with the DMM measurement with some slight variance. 
@@ -82,9 +82,9 @@ _Table 2. Expected and Measured Capacitance_
 | Code  | Expected Capacitance |  Maximum Value |  Minimum Value |   Measured Capacitance | 
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: |
 | 22j | 22.0pF | 23.1pF | 20.9pF | 0.30nF |
-| 105Z | 1.00uF | - | - | 1.19uF |
-| 102 | 1.00nF | - | - | 1.30nF |
-| 470uF | 470uF | - | - | 522uF |
+| 105Z | 1.00uF | 0.8uF | 1.2uF | 1.19uF |
+| 102 | 1.00nF | N/A | N/A | 1.30nF |
+| 470uF | 470uF | 564uF | 376uF | 522uF |
 
 Note: Minimum DMM measurement is 300pF
 
